@@ -281,4 +281,15 @@ sections:
       #     captcha: false
     design:
       columns: '2'
+  - block: markdown
+    id: visitors
+    content:
+      title: Visitors
+      subtitle: ''
+      text: |-
+        <div style="max-width: 420px;">
+        <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=OFu3gjuiHpbQ2-5aDTUHzsRsQM9hw-9AIp124LFpfPo"></script>
+        </div>
+    design:
+      columns: '2'
 ---
