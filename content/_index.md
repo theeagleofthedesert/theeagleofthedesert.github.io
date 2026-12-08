@@ -42,6 +42,17 @@ sections:
       title: Biography
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
+  - block: markdown
+    id: news
+    content:
+      title: News
+      text: |-
+        - **Dec 2026:** Our paper [RVCP](./publication/chen-rvcp-2027/) was accepted to **IEEE INFOCOM 2027** (acceptance rate: 16.8%).
+        - **Dec 2026:** Preprint of [WiLingo-Nav](https://arxiv.org/abs/2612.09771), zero-shot Wi-Fi grounding for VLM navigation, is now on arXiv.
+        - **Nov 2026:** Serving on the program committee of ACM IUI 2027 Posters & Demos.
+        - **Sep 2026:** [RF-HOI](./publication/wang-rf-hoi-2026/) was published in ACM IMWUT.
+    design:
+      columns: '2'
   # - block: skills
   #   content:
   #     title: Skills
